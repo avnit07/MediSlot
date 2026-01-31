@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+
+# environment variables
+.env
+
+# builds
+dist
+build
+
+# logs
+*.log
+
+# OS / editor
+.vscode
+.DS_Store

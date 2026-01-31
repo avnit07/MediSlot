@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+    /* colors */
+    --color-primary: #5f6fff
+
+    /* Fonts */
+
+}
+.active hr{
+    @apply block
+}
+
+
+
+ 
